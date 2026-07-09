@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CampusMind • AI College FAQ Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+  <div class="background-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🎓</div>
+        <div class="brand-text">
+          <h1>CampusMind</h1>
+          <span>AI College Assistant</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <p class="sidebar-label">Quick Questions</p>
+        <div class="suggestion-list" id="suggestionList">
+          <button class="suggestion-chip" data-q="What are the college admission requirements?">📋 Admission requirements</button>
+          <button class="suggestion-chip" data-q="What is the fee structure?">💰 Fee structure</button>
+          <button class="suggestion-chip" data-q="Does the college provide hostel facilities?">🏠 Hostel facilities</button>
+          <button class="suggestion-chip" data-q="How is the placement record of the college?">📈 Placement record</button>
+          <button class="suggestion-chip" data-q="What courses are offered?">🧑‍💻 Courses offered</button>
+          <button class="suggestion-chip" data-q="Is Wi-Fi available on campus?">📶 Wi-Fi on campus</button>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="status-pill">
+          <span class="status-dot"></span> Assistant Online
+        </div>
+        <button class="clear-btn" id="clearChatBtn">🗑️ Clear chat</button>
+      </div>
+    </aside>
+
+    <!-- Chat Panel -->
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="chat-header-left">
+          <div class="avatar bot-avatar">🤖</div>
+          <div>
+            <h2>College FAQ Bot</h2>
+            <p><span class="status-dot small"></span> Powered by TF-IDF + NLP</p>
+          </div>
+        </div>
+        <div class="chat-header-right">
+          <span class="badge">Beta</span>
+        </div>
+      </header>
+
+      <section class="chat-window" id="chatWindow">
+        <!-- messages injected via JS -->
+      </section>
+
+      <form class="chat-input-bar" id="chatForm" autocomplete="off">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Ask about admissions, fees, hostel, placements..."
+          maxlength="500"
+          required
+        />
+        <button type="submit" id="sendBtn" aria-label="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3.4 20.6L21 12 3.4 3.4 3 10l13 2-13 2z" fill="currentColor"/>
+          </svg>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

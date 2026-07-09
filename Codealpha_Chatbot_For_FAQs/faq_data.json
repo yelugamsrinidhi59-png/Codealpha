@@ -1,0 +1,274 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What are the college admission requirements?",
+      "variations": [
+        "how can i get admission",
+        "admission process",
+        "eligibility criteria for admission",
+        "what do i need to get admitted",
+        "how to apply for admission",
+        "admission requirements",
+        "criteria to join college"
+      ],
+      "answer": "Admission requires a minimum of 60% marks in 10+2 (or equivalent) with Physics, Chemistry, and Mathematics. Candidates must also qualify the entrance exam and submit the online application form along with required documents before the deadline."
+    },
+    {
+      "id": 2,
+      "question": "What is the fee structure for the college?",
+      "variations": [
+        "college fees",
+        "how much is the tuition fee",
+        "fee details",
+        "annual fee structure",
+        "cost of the course",
+        "semester fees",
+        "what is the fee"
+      ],
+      "answer": "The annual tuition fee ranges from ₹80,000 to ₹1,50,000 depending on the course and department. This includes tuition, library, and lab charges. Hostel and mess fees are charged separately. Scholarships are available for eligible students."
+    },
+    {
+      "id": 3,
+      "question": "Does the college provide hostel facilities?",
+      "variations": [
+        "hostel facility",
+        "is there accommodation",
+        "hostel details",
+        "residential facility",
+        "do you have hostels",
+        "boarding facility",
+        "campus housing"
+      ],
+      "answer": "Yes, separate hostel facilities are available for boys and girls with 24/7 security, Wi-Fi, mess service, and recreational rooms. Hostel allotment is done on a first-come, first-served basis subject to availability."
+    },
+    {
+      "id": 4,
+      "question": "What is the college timing and schedule?",
+      "variations": [
+        "college hours",
+        "class timings",
+        "what time does college start",
+        "college schedule",
+        "office hours",
+        "working hours of college"
+      ],
+      "answer": "College hours are from 9:00 AM to 4:30 PM, Monday to Saturday. Each period lasts 50 minutes with short breaks and a lunch break from 12:30 PM to 1:15 PM. Saturdays are usually reserved for labs and extracurricular activities."
+    },
+    {
+      "id": 5,
+      "question": "How can I apply for a scholarship?",
+      "variations": [
+        "scholarship process",
+        "financial aid",
+        "merit scholarship",
+        "how to get scholarship",
+        "scholarship eligibility",
+        "fee waiver scheme"
+      ],
+      "answer": "Scholarships are available based on merit, sports achievements, and economic background. You can apply through the student portal by submitting income certificates and academic records. Results are announced within 30 days of application closure."
+    },
+    {
+      "id": 6,
+      "question": "What courses and branches are offered?",
+      "variations": [
+        "available courses",
+        "branches offered",
+        "list of departments",
+        "what programs do you offer",
+        "degree courses available",
+        "specializations offered"
+      ],
+      "answer": "The college offers B.Tech programs in Computer Science, Information Technology, Electronics, Mechanical, and Civil Engineering, along with MBA and MCA postgraduate programs. Each branch includes industry-aligned electives in the final year."
+    },
+    {
+      "id": 7,
+      "question": "How is the placement record of the college?",
+      "variations": [
+        "placement statistics",
+        "job opportunities after college",
+        "average package offered",
+        "placement percentage",
+        "companies visiting campus",
+        "placement record"
+      ],
+      "answer": "The college has an 85%+ placement record with recruiters like TCS, Infosys, Wipro, Amazon, and Accenture visiting every year. The average package is ₹4.5 LPA, while the highest package recorded is ₹28 LPA."
+    },
+    {
+      "id": 8,
+      "question": "Is there a library facility available?",
+      "variations": [
+        "library details",
+        "does the college have a library",
+        "library timings",
+        "book availability",
+        "digital library access",
+        "reading room facility"
+      ],
+      "answer": "Yes, the central library has over 50,000 books, national and international journals, and a digital e-library accessible 24/7. It remains open from 8:00 AM to 8:00 PM on all working days."
+    },
+    {
+      "id": 9,
+      "question": "What extracurricular activities are available?",
+      "variations": [
+        "clubs and societies",
+        "sports facilities",
+        "cultural events",
+        "extracurricular activities",
+        "student clubs",
+        "fest and events"
+      ],
+      "answer": "Students can join technical clubs, cultural societies, sports teams, and coding clubs. The college hosts an annual technical fest, cultural fest, and sports meet, along with regular workshops and hackathons."
+    },
+    {
+      "id": 10,
+      "question": "How do I contact the college administration?",
+      "variations": [
+        "contact details",
+        "college phone number",
+        "admin office contact",
+        "how to reach college",
+        "college email address",
+        "support contact"
+      ],
+      "answer": "You can reach the college administration office at contact@collegename.edu or call +91-9876543210 between 9 AM and 5 PM, Monday to Saturday. The admin office is located in the main building, Block A."
+    },
+    {
+      "id": 11,
+      "question": "What is the attendance policy?",
+      "variations": [
+        "minimum attendance required",
+        "attendance rules",
+        "how much attendance is needed",
+        "attendance criteria",
+        "condonation of attendance"
+      ],
+      "answer": "A minimum of 75% attendance is mandatory to be eligible for semester examinations. Students with attendance between 65-74% may apply for condonation with a valid medical certificate or genuine reason."
+    },
+    {
+      "id": 12,
+      "question": "How can I check my exam results?",
+      "variations": [
+        "exam results",
+        "how to check marks",
+        "result declaration date",
+        "semester results",
+        "where can i see my grades",
+        "result portal"
+      ],
+      "answer": "Exam results are published on the official student portal within 3-4 weeks after the exams. You can log in using your roll number and date of birth to view your grade card and download the marksheet."
+    },
+    {
+      "id": 13,
+      "question": "Does the college provide transportation facility?",
+      "variations": [
+        "bus facility",
+        "transport service",
+        "college bus routes",
+        "is there a shuttle service",
+        "transportation available"
+      ],
+      "answer": "Yes, the college provides bus transportation covering major routes across the city. Bus passes can be obtained from the transport office, and route details are available on the college website."
+    },
+    {
+      "id": 14,
+      "question": "What is the process for hostel fee payment?",
+      "variations": [
+        "hostel fee payment",
+        "how to pay hostel fees",
+        "hostel payment mode",
+        "hostel fee deadline"
+      ],
+      "answer": "Hostel fees can be paid online through the student portal using net banking, UPI, or debit/credit card. Fees are collected semester-wise, and late payments attract a fine of ₹500 per week."
+    },
+    {
+      "id": 15,
+      "question": "Are there internship opportunities for students?",
+      "variations": [
+        "internship program",
+        "summer internship",
+        "industrial training",
+        "internship opportunities",
+        "does the college arrange internships"
+      ],
+      "answer": "Yes, the college has tie-ups with various companies for summer and winter internships. Students in their pre-final and final year are encouraged to apply through the Training and Placement Cell for internships lasting 6-12 weeks."
+    },
+    {
+      "id": 16,
+      "question": "What documents are required at the time of admission?",
+      "variations": [
+        "required documents for admission",
+        "documents needed",
+        "admission document checklist",
+        "what papers do i need"
+      ],
+      "answer": "Required documents include 10th and 12th mark sheets, transfer certificate, migration certificate, entrance exam scorecard, category certificate (if applicable), passport-size photographs, and Aadhaar card copy."
+    },
+    {
+      "id": 17,
+      "question": "Is Wi-Fi available on campus?",
+      "variations": [
+        "wifi facility",
+        "internet access on campus",
+        "campus wifi",
+        "does college have internet",
+        "wifi availability"
+      ],
+      "answer": "Yes, high-speed Wi-Fi is available across the entire campus including classrooms, library, hostels, and common areas, provided free of cost to all enrolled students and faculty."
+    },
+    {
+      "id": 18,
+      "question": "What is the medium of instruction?",
+      "variations": [
+        "language of teaching",
+        "medium of teaching",
+        "is teaching in english",
+        "instruction language"
+      ],
+      "answer": "The medium of instruction for all courses is English. Study materials, exams, and official communication are also conducted in English to prepare students for global career opportunities."
+    },
+    {
+      "id": 19,
+      "question": "Does the college have a canteen or cafeteria?",
+      "variations": [
+        "canteen facility",
+        "food court in college",
+        "cafeteria details",
+        "is there a canteen",
+        "food available on campus"
+      ],
+      "answer": "Yes, the college has a well-maintained canteen and cafeteria offering hygienic and affordable food, snacks, and beverages from 8:00 AM to 6:00 PM on all working days."
+    },
+    {
+      "id": 20,
+      "question": "How can I apply for a leave of absence?",
+      "variations": [
+        "leave application process",
+        "how to apply for leave",
+        "medical leave process",
+        "leave request procedure"
+      ],
+      "answer": "Leave applications must be submitted to your respective class coordinator through the student portal, accompanied by a valid reason or medical certificate for illness. Approval is usually granted within 2-3 working days."
+    }
+  ],
+  "fallback_responses": [
+    "I'm not fully sure about that. Could you please rephrase your question or contact the college administration office for detailed information?",
+    "Hmm, I couldn't find a confident match for that question. Try asking about admissions, fees, hostel, placements, or courses!",
+    "That's a bit outside what I know right now. You can reach out to admin@collegename.edu for more specific queries.",
+    "I don't have enough information to answer that accurately. Could you try rewording your question?"
+  ],
+  "greetings": {
+    "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "greetings"],
+    "responses": [
+      "Hello! 👋 I'm your College FAQ Assistant. Ask me about admissions, fees, hostel, placements, and more!",
+      "Hi there! How can I help you today? You can ask me anything about our college."
+    ]
+  },
+  "thanks": {
+    "patterns": ["thanks", "thank you", "thankyou", "thx", "appreciate it"],
+    "responses": [
+      "You're welcome! Feel free to ask if you have more questions. 😊",
+      "Glad I could help! Let me know if there's anything else."
+    ]
+  }
+}
